@@ -1,0 +1,10 @@
+# Versions verified against these notebooks 
+qiskit==2.4.2
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.47.0
+qiskit-qasm3-import
+pylatexenc
+jupyter
+numpy
+matplotlib
+plotly

@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# IBM Quantum / Qiskit runtime credentials — never commit these
+.qiskit/
+qiskit-ibm.json
+*.token
+
+# OS cruft
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
